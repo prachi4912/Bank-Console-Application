@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-23">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="lib" path="C:/Users/Lenovo/Downloads/poi-5.2.3.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Lenovo/Downloads/poi-ooxml-5.2.3.jar" sourcepath=""/>
+	<classpathentry kind="lib" path="C:/Users/Lenovo/Downloads/poi-ooxml-lite-5.2.3.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Lenovo/Downloads/commons-collections4-4.4.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Lenovo/Downloads/xmlbeans-5.1.1.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Lenovo/Downloads/log4j-core-2.17.2.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Lenovo/Downloads/log4j-api-2.17.2.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Lenovo/Downloads/commons-compress-1.28.0-bin/commons-compress-1.28.0/commons-compress-1.28.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Lenovo/Downloads/commons-io-2.15.1.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Lenovo/Downloads/commons-lang3-3.14.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Lenovo/Downloads/mysql-connector-java-8.0.21 (1).jar"/>
+	<classpathentry kind="lib" path="C:/Users/Lenovo/Downloads/itextpdf-5.5.13.3.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>
